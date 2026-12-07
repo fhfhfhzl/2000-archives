@@ -25,11 +25,11 @@ function initCollectionSlider() {
     const count = document.querySelector('.collection-count');
     const progress = document.querySelector('.collection-progress-bar');
 
-    const gap = 12;
+    const gap = 0;
     const duration = 600;
     const delay = 3000;
 
-    let visible = 3;
+    let visible = 1;
     let position = 0;
     let current = 0;
     let slideWidth = 0;
@@ -41,17 +41,7 @@ function initCollectionSlider() {
     let pointerStart = null;
 
     function getVisibleCount() {
-
-        if (window.innerWidth <= 768) {
-            return 1;
-        }
-
-        if (window.innerWidth <= 1024) {
-            return Math.min(2, total);
-        }
-
-        return Math.min(3, total);
-
+        return 1;
     }
 
     function updateCounter() {
@@ -227,7 +217,7 @@ function initCollectionSlider() {
         track.style.flexWrap = 'nowrap';
         track.style.gap = gap + 'px';
         track.style.width = '100%';
-        track.style.height = 'auto';
+        track.style.height = '100%';
         track.style.margin = '0';
         track.style.padding = '0';
 
