@@ -321,10 +321,9 @@ header.menu-open,
 
 main > .section1 {
     position: relative;
-    height: 85vh;
-    height: 85svh;
-    min-height: 500px;
-    max-height: 850px;
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
     padding: 0;
     background-color: var(--primary);
     color: white;
@@ -336,6 +335,7 @@ main > .section1 {
     inset: 0;
     width: 100%;
     height: 100%;
+    object-fit: cover;
 }
 
 .hero-overlay {
@@ -389,7 +389,7 @@ main > .section1 {
 
 .hero-bottom {
     position: absolute;
-    bottom: 20px;
+    bottom: 24px;
     left: max(5%, calc((100% - 1280px) / 2));
     right: max(5%, calc((100% - 1280px) / 2));
     display: flex;
@@ -689,12 +689,6 @@ main > .section1 {
     color: white;
 }
 
-
-
-
-
-
-
 .collection-count {
     font-family: 'Space Grotesk', sans-serif;
     font-size: 12px;
@@ -730,9 +724,6 @@ main > .section1 {
     background: white;
     color: var(--primary);
 }
-
-
-
 
 .lookbook-grid {
     display: grid;
@@ -1017,7 +1008,6 @@ body:has(dialog[open]) {
         max-height: 330px;
     }
 
-
     .lookbook-image {
         max-height: 290px;
     }
@@ -1051,10 +1041,9 @@ body:has(dialog[open]) {
     }
 
     main > .section1 {
-        height: 75vh;
-        height: 75svh;
-        min-height: 450px;
-        max-height: 650px;
+        width: 100%;
+        height: 100vh;
+        height: 100svh;
     }
 
     .hero-content h1 {
@@ -1074,7 +1063,7 @@ body:has(dialog[open]) {
 
     .hero-bottom {
         font-size: 9px;
-        bottom: 15px;
+        bottom: 18px;
     }
 
     .section-title {
@@ -1179,11 +1168,6 @@ body:has(dialog[open]) {
         max-height: 160px;
     }
 
-
-
-
-
-
     .collection-controls button {
         width: 32px;
         height: 32px;
@@ -1257,8 +1241,6 @@ body:has(dialog[open]) {
     .section-title h2 {
         font-size: 32px;
     }
-
-
 
     .product-info h3 {
         font-size: 11px;
